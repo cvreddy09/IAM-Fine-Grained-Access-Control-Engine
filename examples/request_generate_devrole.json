@@ -1,0 +1,21 @@
+{
+  "role_name": "DevRole",
+  "org_id": "o-hfkkfnkfh",
+  "account_id": "111122223333",
+  "region": "us-east-1",
+  "project": "xyz",
+  "environment": "dev",
+  "owner": "vunnath",
+  "service": "dynamodb",
+  "actions": [
+    "dynamodb:GetItem",
+    "dynamodb:Query"
+  ],
+  "resources": [
+    "table/xyz-*"
+  ],
+  "require_mfa": true,
+  "allowed_principal_arns": [
+    "arn:aws:iam::*:role/parentrole"
+  ]
+}
